@@ -1,0 +1,14 @@
+# Root-level .gitignore
+node_modules/
+.env
+.DS_Store
+*.zip
+
+# Backend specific
+/backend/.env
+/backend/generated_apps/
+/backend/path/
+
+# Frontend specific
+/frontend/dist/
+/frontend/node_modules/

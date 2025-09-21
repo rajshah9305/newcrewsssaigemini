@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-socketio[asyncio_client]
+python-multipart
+pydantic>=2.5.0
+python-dotenv
+google-generativeai
+crewai
+crewai-tools
+langchain-google-genai
+sqlalchemy
+alembic

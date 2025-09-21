@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/agentworkflow.tsx","./src/components/apppreview.tsx","./src/components/codeviewer.tsx","./src/components/herosection.tsx","./src/components/inputform.tsx","./src/components/loadingspinner.tsx","./vite.config.ts"],"version":"5.9.2"}
